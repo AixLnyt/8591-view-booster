@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/proxies*.txt
+data/ok_*.txt
+data/verified_*.txt
+data/token*.txt
+
+data/views_log.csv
+data/netlog.json
+data/state.json
+data/fired.txt
+data/*.bak
